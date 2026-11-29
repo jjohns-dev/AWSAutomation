@@ -24,7 +24,7 @@
     # CompanyName     = 'Unknown'
 
     # Copyright statement for this module
-    Copyright         = '(c) 2018-2026 Justin Johns. All rights reserved.'
+    Copyright         = '(c) 2018-2026 Justin Johns. Licensed under the MIT License.'
 
     # Description of the functionality provided by this module
     Description       = 'Functions used for reporting on AWS resources and configurations including some to create CloudFormation templates from existing AWS infrastructure'
